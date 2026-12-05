@@ -1,7 +1,8 @@
-[
-"base_url": "https://github.com/mekau83-glitch/noid-store/releases/download/first/",
-  "apps": 
-        {
+
+{
+  "base_url": "https://github.com/mekau83-glitch/noid-store/releases/download/first/",
+  "apps": [
+    {
       "name": "NOiD Store",
       "desc": "The Official NOiD App Store",
       "pname": "app.grapheneos.apps",
@@ -40,8 +41,8 @@
       "version": "14300",
       "icon": "wallet.png",
       "filename": "atomicwallet-1.43.0.apk"
-     },
-     {
+    },
+    {
       "name": "Cake Wallet v6.4.6",
       "desc": "Cake Wallet is a free, open-source, non-custodial multi-currency cryptocurrency wallet launched in 2018.",
       "pname": "com.cakewallet.cake_wallet",
@@ -59,7 +60,7 @@
     },
     {
       "name": "Molly-v8.37.3-2",
-            "desc": "Molly is an independent Signal fork for Android with improved features: Fully FOSS, Contains no proprietary blobs, unlike Signal, Encrypted, Protects database with Local Encryption",
+      "desc": "Molly is an independent Signal fork for Android with improved features: Fully FOSS, Contains no proprietary blobs, unlike Signal, Encrypted, Protects database with Local Encryption",
       "pname": "im.molly.app",
       "version": "178602",
       "icon": "Molly.png",
@@ -67,7 +68,7 @@
     },
     {
       "name": "Mullvadv VPN-2026.12",
-            "desc": "Free the internet from mass surveillance and censorship. Fight for privacy with Mullvad VPN",
+      "desc": "Free the internet from mass surveillance and censorship. Fight for privacy with Mullvad VPN",
       "pname": "net.mullvad.mullvadvpn",
       "version": "26129000",
       "icon": "MullvadVPN.png",
@@ -83,7 +84,7 @@
     },
     {
       "name": "ProtonMail-7.11.5_18317",
-            "desc": "ProtonMail is a highly-regarded email service for users prioritizing privacy and security due to its end-to-end encryption and Swiss jurisdiction",
+      "desc": "ProtonMail is a highly-regarded email service for users prioritizing privacy and security due to its end-to-end encryption and Swiss jurisdiction",
       "pname": "ch.protonmail.android",
       "version": "18317",
       "icon": "ProtonMail.png",
@@ -99,7 +100,7 @@
     },
     {
       "name": "Threema Libre 6.5.3l",
-            "desc": "In Threema Libre, there’s no single line of code that would require a proprietary software library from Google or any other third party. Push notifications, for example, will only be delivered using Threema Push, and a fallback to Google’s push service is ruled out from the outset. Since Threema Libre also supports reproducible builds, it’s comparatively easy to verify that the installed app cannot leak any data to Google. And because the whole code including all components is open source, the app can be audited in its entirety.",
+      "desc": "In Threema Libre, there’s no single line of code that would require a proprietary software library from Google or any other third party. Push notifications, for example, will only be delivered using Threema Push, and a fallback to Google’s push service is ruled out from the outset. Since Threema Libre also supports reproducible builds, it’s comparatively easy to verify that the installed app cannot leak any data to Google. And because the whole code including all components is open source, the app can be audited in its entirety.",
       "pname": "ch.threema.app.libre",
       "version": "1216",
       "icon": "threema_libre.png",
@@ -107,7 +108,7 @@
     },
     {
       "name": "KryptEY",
-            "desc": "Encrypted Keyboard",
+      "desc": "Encrypted Keyboard",
       "pname": "com.amnesica.kryptey",
       "version": "24",
       "icon": "kryptEY.png",
@@ -115,7 +116,7 @@
     },
     {
       "name": "Standard Notes",
-            "desc": "Standard Notes is a free, secure note-taking app with powerful end-to-end encryption, unparalleled privacy features, and seamless cross-platform syncing on unlimited devices.",
+      "desc": "Standard Notes is a free, secure note-taking app with powerful end-to-end encryption, unparalleled privacy features, and seamless cross-platform syncing on unlimited devices.",
       "pname": "com.standardnotes",
       "version": "3005233",
       "icon": "Standard.png",
@@ -123,7 +124,7 @@
     },
     {
       "name": "Telegram 12.10.6",
-            "desc": "Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.",
+      "desc": "Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.",
       "pname": "org.telegram.messenger.web",
       "version": "71589",
       "icon": "Telegram.png",
@@ -131,7 +132,7 @@
     },
     {
       "name": "Telegram-X-0.28.3.1785",
-            "desc": "Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.",
+      "desc": "Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.",
       "pname": "org.thunderdog.challegram",
       "version": "1785200",
       "icon": "Telegramx.png",
@@ -139,45 +140,43 @@
     },
     {
       "name": "Tor Browser",
-            "desc": "Deep Web Browser",
+      "desc": "Deep Web Browser",
       "pname": "org.torproject.torbrowser",
       "version": "2016187202",
       "icon": "TorBrowser.jpeg",
       "filename": "tor-browser-android-aarch64-15.0.24.apk"
-      },
-      {
+    },
+    {
       "name": "Tuta Mail",
-            "desc": "Tuta automatically encrypts all your data end-to-end with post-quantum cryptography which makes it the safest email provider.",
+      "desc": "Tuta automatically encrypts all your data end-to-end with post-quantum cryptography which makes it the safest email provider.",
       "pname": "de.tutao.tutanota",
       "version": "396665",
       "icon": "Tuta.png",
       "filename": "Tutanota_353.260624.0_apkcombo.com.apk"
-      },
-      {
+    },
+    {
       "name": "MS Excel",
-            "desc": "MS Excel Spreadsheets",
+      "desc": "MS Excel Spreadsheets",
       "pname": "com.microsoft.office.excel",
       "version": "2006064003",
       "icon": "Excel.png",
       "filename": "Microsoft+Excel_+Spreadsheets_16.0.19822.20104_APKPure.apk"
-      },
-      {
+    },
+    {
       "name": "We Chat 8.0.77",
       "desc": "Chat and make calls with friends, share your life's favorite Moments, enjoy mobile payment features, and much more.",
       "pname": "com.tencent.mm",
       "version": "3160",
       "icon": "wechat.png",
       "filename": "com.tencent.mm_8.0.77-3160_minAPI24.arm64-v8a.nodpi._apkmirror.com.apk"
-      },
-      {
-     "name": "App Centre",
+    },
+    {
+      "name": "App Centre",
       "desc": "App Centre by Unplugged. Registration on the app and update within app is required to use",
       "pname": "com.unplugged.store",
       "version": "66",
       "icon": "Screenshot_20261012_163159_UP.Store.jpg",
       "filename": "up_store.apk"
-      },
-      
+    }
   ]
-  
-
+}
