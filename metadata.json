@@ -58,12 +58,12 @@
       "filename": "NOiD_1.3.8+31.apk"
     },
     {
-      "name": "Molly v8.34.2-1",
+      "name": "Molly-v8.37.3-2",
             "desc": "Molly is an independent Signal fork for Android with improved features: Fully FOSS, Contains no proprietary blobs, unlike Signal, Encrypted, Protects database with Local Encryption",
       "pname": "im.molly.app",
-      "version": "177501",
+      "version": "178602",
       "icon": "Molly.png",
-      "filename": "Molly-v8.34.2-1.apk"
+      "filename": "Molly-v8.37.3-2.apk"
     },
     {
       "name": "Mullvadv VPN-2026.12",
@@ -169,13 +169,13 @@
       "icon": "wechat.png",
       "filename": "com.tencent.mm_8.0.77-3160_minAPI24.arm64-v8a.nodpi._apkmirror.com.apk"
       },
-      {
+      
       "name": "App Centre",
       "desc": "App Centre by Unplugged. Registration on the app and update within app is required to use",
       "pname": "com.unplugged.store",
       "version": "66",
       "icon": "Screenshot_20261012_163159_UP.Store.jpg",
       "filename": "up_store.apk"
-    }
+    
   ]
 }
