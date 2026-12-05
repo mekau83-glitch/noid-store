@@ -170,13 +170,14 @@
       "filename": "com.tencent.mm_8.0.77-3160_minAPI24.arm64-v8a.nodpi._apkmirror.com.apk"
       },
       {
-     ] 
-      "name": "App Centre",
+     "name": "App Centre",
       "desc": "App Centre by Unplugged. Registration on the app and update within app is required to use",
       "pname": "com.unplugged.store",
       "version": "66",
       "icon": "Screenshot_20261012_163159_UP.Store.jpg",
       "filename": "up_store.apk"
-    
+      },
+      {
+  [
   
 }
