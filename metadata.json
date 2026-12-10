@@ -155,12 +155,28 @@
       "filename": "Tutanota_353.260624.0_apkcombo.com.apk"
     },
     {
+      "name": "Snapchat",
+      "desc": "Snapchat is a multimedia messaging and social media app developed by Snap Inc., best known for photos, videos, and chat messages that disappear after being viewed. Unlike apps that open to a newsfeed, it opens straight to the camera so people can quickly share everyday moments with friends.",
+      "pname": "com.snapchat.android",
+      "version": "334222",
+      "icon": "snapchat1.jpg",
+      "filename": "com.snapchat.android.apk"
+    },
+    {
       "name": "MS Excel",
       "desc": "MS Excel Spreadsheets",
       "pname": "com.microsoft.office.excel",
       "version": "2006064003",
       "icon": "Excel.png",
       "filename": "Microsoft+Excel_+Spreadsheets_16.0.19822.20104_APKPure.apk"
+    },
+    {
+      "name": "Whatsapp",
+      "desc": "WhatsApp is a free messaging and calling app owned by Meta that runs over the internet instead of using your cell plan's minutes or SMS texts.",
+      "pname": "com.whatsapp",
+      "version": "264907049",
+      "icon": "whatsapp1.png.png",
+      "filename": "WhatsApp.apk"
     },
     {
       "name": "We Chat 8.0.77",
