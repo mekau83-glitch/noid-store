@@ -59,6 +59,22 @@
       "filename": "NOiD_1.3.8+31.apk"
     },
     {
+      "name": "NOiD Shield",
+      "desc": "Monitor your Network and DNS traffic. DNS + Firewall + VPN has three primary modes, VPN, DNS, and Firewall. The VPN (proxifier) mode supports multiple WireGuard upstreams in a split-tunnel configuration.",
+      "pname": "com.noid.shield",
+      "version": "30000005",
+      "icon": "NShield.jpg",
+      "filename": "noid_shield_1.0.4.apk"
+    },
+    {
+      "name": "NOiD Toolkit",
+      "desc": "Anti-surveillance tools and surveillance monitoring finder. 29 tools for wireless analysis, sensor monitoring, network scanning, and security auditing.",
+      "pname": "com.noid.toolkit",
+      "version": "2",
+      "icon": "Ntoolkit.jpg",
+      "filename": "noid_toolkit_0.1.1.apk"
+    },
+    {
       "name": "Molly-v8.37.3-2",
       "desc": "Molly is an independent Signal fork for Android with improved features: Fully FOSS, Contains no proprietary blobs, unlike Signal, Encrypted, Protects database with Local Encryption",
       "pname": "im.molly.app",
