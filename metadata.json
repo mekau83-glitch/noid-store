@@ -11,6 +11,14 @@
       "filename": "NOiD_Store.apk"
     },
     {
+      "name": "SigNOiD",
+      "desc": "The official NOiD version of Signal/Molly. Features include updated UI, Voice changer for active calls and voice notes. Compatible with other users using only signal or molly.",
+      "pname": "com.signoid.protocol",
+      "version": "6",
+      "icon": "signoid1.jpg",
+      "filename": "SigNOiD.1.0.5.apk"
+    },
+    {
       "name": "Cheogram Burner Caller and SMS",
       "desc": "Cheogram Caller and SMS. Users can setup a second burner number, call and text like a regular phone number. App requires payment within the app for the service",
       "pname": "com.cheogram.android",
